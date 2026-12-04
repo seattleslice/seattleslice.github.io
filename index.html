@@ -854,6 +854,58 @@
       padding-bottom: 48px;
     }
 
+    .funder-credit {
+      text-align: center;
+      padding: 40px 24px 56px;
+    }
+
+    .funder-credit__label {
+      margin: 0;
+      font-size: 15px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #8ab4e0;
+    }
+
+    .funder-credit__logo {
+      display: inline-block;
+      width: 150px;
+      transition: transform 0.3s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .funder-credit__logo img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .funder-credit__logo:hover,
+    .funder-credit__logo:focus-visible {
+      transform: scale(1.05);
+    }
+
+    .funder-credit__logo:focus-visible {
+      outline: 2px solid #f5ee1d;
+      outline-offset: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .funder-credit__logo {
+        transition: none;
+      }
+      .funder-credit__logo:hover,
+      .funder-credit__logo:focus-visible {
+        transform: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .funder-credit { padding: 32px 24px 44px; }
+      .funder-credit__label { font-size: 13px; letter-spacing: 1.2px; }
+      .funder-credit__logo { width: 128px; }
+    }
+
     /* Centered call-to-action button in the About section */
     .about__cta {
       text-align: center;
@@ -3913,6 +3965,14 @@
     </section>
 
     <div class="divider"></div>
+
+    <!-- Funder credit -->
+    <section class="funder-credit reveal">
+      <p class="funder-credit__label">Free and reduced cost access supported by:</p>
+      <a class="funder-credit__logo" href="https://www.4culture.org/" target="_blank" rel="noopener noreferrer" aria-label="4Culture">
+        <img src="images/sponsors/4culture-white.png" width="270" height="270" alt="4Culture" loading="lazy">
+      </a>
+    </section>
 
     <!-- <!-- Tickets -->
     <!-- <section class="section reveal" id="tickets"> -->
